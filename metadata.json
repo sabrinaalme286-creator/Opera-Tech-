@@ -1,0 +1,10 @@
+{
+  "name": "Opera Tech - Controle Inteligente de O.S.",
+  "description": "Sistema avançado para controle e rastreabilidade de Ordens de Serviço para o setor gráfico e editorial, com gestão por perfis, checklists obrigatórios e Kanban.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
